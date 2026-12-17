@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff7a00">
+  <title>Alysia — de ultieme legend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght+@400;700;800&family=Titan+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="#top" aria-label="Naar boven">A<span>♥</span></a>
+    <div class="nav-actions">
+      <a class="nav-pill" href="#stats">Alysia DNA <span>↗</span></a>
+      <a class="gift-button" href="https://abeto.app/a/qrccwx" target="_blank" rel="noopener noreferrer">
+        🎁 Cadeau voor Alysia
+      </a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Expert in gezellig zijn</p>
+        <h1>Dit is<br><em>ALYSIA</em></h1>
+        <p class="intro">
+          Lui op het bankje, een aas in de gym en altijd klaar om voor iemand te zorgen.
+          Een combinatie die wetenschappelijk nog steeds wordt onderzocht.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#stats">Ontdek haar krachten <span>↓</span></a>
+          <button class="button button-light" id="fantaButton" type="button">Giet Fanta! <span>＋</span></button>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Illustratie van een Fanta-fles">
+        <div class="spark spark-one">✦</div>
+        <div class="spark spark-two">✦</div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="bottle">
+          <div class="bottle-cap"></div>
+          <div class="bottle-neck"></div>
+          <div class="bottle-body">
+            <div class="bottle-shine"></div>
+            <div class="bottle-label">
+              <span class="fanta-mark">Fanta</span>
+              <strong>VITAMIN C* ?</strong>
+            </div>
+          </div>
+        </div>
+        <div class="stamp">100%<br><b>FANTA</b><br>LOYAL</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Alysia feiten">
+      <div class="ticker-track">
+        <span>LUIGIRL ★</span><span>GYM QUEEN ★</span><span>LIEFDELIJK ★</span>
+        <span>SO NOODZAKELIJKE VALSSPELER ★</span><span>GRAPPIG ★</span>
+        <span>LUIGIRL ★</span><span>GYM QUEEN ★</span><span>LIEFDELIJK ★</span>
+      </div>
+    </section>
+
+    <section class="stats" id="stats">
+      <article class="stat-card coral">
+        <p class="card-number">01</p>
+        <div class="card-icon">🛋️</div>
+        <h2>Luie modus</h2>
+        <p>Actief 0 minuten. Comfortniveau 9000.</p>
+        <div class="meter"><span style="--level: 92%"></span></div>
+      </article>
+
+      <article class="stat-card yellow">
+        <p class="card-number">02</p>
+        <div class="card-icon">🏋️</div>
+        <h2>Gym kracht</h2>
+        <p>Komt binnen. Eindigt sterker dan ze begon.</p>
+        <div class="meter"><span style="--level: 78%"></span></div>
+      </article>
+
+      <article class="stat-card mint">
+        <p class="card-number">03</p>
+        <div class="card-icon">💚</div>
+        <h2>Voor iedereen</h2>
+        <p>Grappig, lief én altijd bezorgzaam.</p>
+        <div class="meter"><span style="--level: 100%"></span></div>
+      </article>
+    </section>
+
+    <section class="debate">
+      <div class="debate-copy">
+        <p class="eyebrow dark"><span></span> Noodzakelijke discussie</p>
+        <h2>Fanta of <em>Ice Tea</em>?</h2>
+      </div>
+      <div class="versus">
+        <article class="drink drink-fanta">
+          <span class="drink-badge">TEAM ALYSIA</span>
+          <div class="can can-orange">
+            <strong>FANTA</strong>
+            <small>oranje confidence</small>
+          </div>
+        </article>
+        <div class="vs">VS</div>
+        <article class="drink drink-tea">
+          <span class="drink-badge">JURIE</span>
+          <div class="can can-tea">
+            <strong>ICE TEA</strong>
+            <small>logisch is dit beter</small>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="finale">
+      <p>Dus kort samengevat:</p>
+      <h2>Alysia is <span id="rotatingWord">fanta_stisch</span>.</h2>
+      <button class="button button-dark finale-button" id="moreButton" type="button">Nog een feit <span>＋</span></button>
+      <div class="fact" id="fact" aria-live="polite"></div>
+    </section>
+
+    <section class="christmas-gift" aria-label="Kerstboomcadeau voor Alysia">
+      <div class="christmas-tree" aria-hidden="true">
+        <span class="tree-star">★</span>
+        <span class="tree-top"></span>
+        <span class="tree-middle"></span>
+        <span class="tree-bottom"></span>
+        <span class="tree-trunk"></span>
+      </div>
+      <div class="gift" aria-hidden="true">
+        <span class="gift-lid"></span>
+        <span class="gift-ribbon"></span>
+        <span class="gift-box"></span>
+        <strong>Cadeau voor Alysia</strong>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const fantaButton = document.querySelector("#fantaButton");
+    const moreButton = document.querySelector("#moreButton");
+    const fact = document.querySelector("#fact");
+
+    fantaButton.addEventListener("click", () => {
+      for (let i = 0; i < 30; i++) {
+        const bubble = document.createElement("span");
+        bubble.className = "floating-bubble";
+        bubble.textContent = i % 3 === 0 ? "★" : "●";
+        bubble.style.left = `${20 + Math.random() * 60}%`;
+        bubble.style.setProperty("--drift", `${-80 + Math.random() * 160}px`);
+        bubble.style.animationDelay = `${Math.random() * 0.25}s`;
+        document.body.appendChild(bubble);
+        bubble.addEventListener("animationend", () => bubble.remove());
+      }
+    });
+
+    const facts = [
+      "engels is fanta_stisch",
+      "Ice tea is nog steeds veel beter dan fanta",
+      "Valsspelen? Nee, creatief winnen.",
+      "valsspeler"
+    ];
+
+    let factIndex = 0;
+    moreButton.addEventListener("click", () => {
+      fact.textContent = facts[factIndex % facts.length];
+      fact.classList.remove("show");
+      void fact.offsetWidth;
+      fact.classList.add("show");
+      factIndex++;
+    });
+
+  </script>
+</body>
+</html>
